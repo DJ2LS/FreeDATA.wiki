@@ -1,4 +1,4 @@
-# 1 Starting the TNC daemon
+# 1. Starting the TNC daemon
 ```
 cd /home/$USER/FreeDATA/tnc
 python3 daemon.py
@@ -11,7 +11,7 @@ A successfull start looks like this.
 ```
 
 
-# 2 Starting the GUI
+# 2. Starting the GUI
 * Note: There will be an error on startup, that "daemon" can't be found, This is because the gui is looking for precompiled tnc software. This error can be ignored, if you're running the tnc manually from source and should occur if you're using the app bundle.
 
 * The gui is creating a directory "FreeDATA" for saving settings in /home/$USER/.config/
