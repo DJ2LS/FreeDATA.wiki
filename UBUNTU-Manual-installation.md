@@ -1,4 +1,4 @@
-Tested with Ubuntu 20.04 LTS
+Tested with Ubuntu 20.04 LTS, Debian 10, Mint 20
 
 # 1. Permissions
 add user to dialout group to access serial devices without root
@@ -15,6 +15,7 @@ sudo apt install python3-hamlib (if not found: python3-libhamlib2)
 sudo apt install python3 portaudio19-dev python3-pyaudio python3-pip
 pip3 install psutil crcengine ujson pyserial numpy structlog
 ```
+
 # 3. Install FreeDATA
 ```
 git clone https://github.com/DJ2LS/FreeDATA.git
