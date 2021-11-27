@@ -33,7 +33,7 @@ cmake ..
 make
 ```
 
-# Optional: Install newer/latest Hamlib if needed
+# Optional: Update Hamlib
 Older versions of Ubuntu, like Ubuntu 20.04 LTS or Suse have sometimes outdated versions of Hamlib in their repositories. If you need a newer version, because of your radio for example, you can install the latest version from source.
 ```
 sudo apt install libusb-1.0-0
