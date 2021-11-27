@@ -1,3 +1,5 @@
+Tested with Ubuntu 20.04 LTS
+
 # 1. Starting the TNC daemon
 ```
 cd /home/$USER/FreeDATA/tnc
