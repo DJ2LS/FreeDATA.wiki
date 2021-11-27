@@ -1,3 +1,5 @@
+Tested with Ubuntu 20.04 LTS
+
 # 1. Permissions
 add user to dialout group to access serial devices without root
 ```
