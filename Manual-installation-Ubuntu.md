@@ -1,9 +1,10 @@
-# 0. add user to dialout group to access serial devices without root
+# 1. Permissions
+add user to dialout group to access serial devices without root
 ```
 sudo adduser $USER dialout
 logout / login
 ```
-# 1. Install dependencies
+# 2. Dependencies
 ```
 sudo apt install git build-essential cmake npm
 sudo npm install -g n
@@ -12,7 +13,7 @@ sudo apt install python3-hamlib (if not found: python3-libhamlib2)
 sudo apt install python3 portaudio19-dev python3-pyaudio python3-pip
 pip3 install psutil crcengine ujson pyserial numpy structlog
 ```
-# 2. Install FreeDATA
+# 3. Install FreeDATA
 ```
 git clone https://github.com/DJ2LS/FreeDATA.git
 cd FreeDATA/gui
