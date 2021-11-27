@@ -1,4 +1,3 @@
-## Manual Installation Ubuntu
 ### 0. add user to dialout group to access serial devices without root
 ```
 sudo adduser $USER dialout
