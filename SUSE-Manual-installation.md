@@ -11,6 +11,7 @@ pip3 install psutil crcengine ujson pyserial numpy structlog
 ```
 
 # 2. Install hamlib python binding
+```
 sudo zypper install git python3-devel swig
 cd ~/Downloads
 wget https://github.com/Hamlib/Hamlib/releases/download/4.3.1/hamlib-4.3.1.tar.gz
@@ -20,3 +21,4 @@ cd hamlib-4.3.1
 make
 sudo make install
 sudo ldconfig
+```
