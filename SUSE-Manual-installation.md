@@ -22,3 +22,23 @@ make
 sudo make install
 sudo ldconfig
 ```
+
+# 3. Install FreeDATA
+```
+git clone https://github.com/DJ2LS/FreeDATA.git
+cd FreeDATA/gui
+npm i
+cd ..
+```
+# Optional: Install codec2
+If you want to use the latest version of codec2, just download and compile it.
+The tnc will detect, if a self compiled version is used. Otherwise a precompiled binary will be used.
+```
+cd tnc (FreeDATA/tnc)
+git clone https://github.com/drowe67/codec2.git
+cd codec2
+mkdir build_linux
+cd build_linux
+cmake ..
+make
+```
