@@ -1,7 +1,7 @@
 Tested with openSuse 15.3
 # 1. Permissions
-```
 add user to dialout group to access serial devices without root
+```
 sudo usermod -a -G dialout
 ```
 # 2. Dependencies
