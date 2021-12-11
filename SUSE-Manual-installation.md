@@ -1,6 +1,10 @@
 Tested with openSuse 15.3
-
-# 1. Dependencies
+# 1. Permissions
+```
+add user to dialout group to access serial devices without root
+sudo usermod -a -G dialout
+```
+# 2. Dependencies
 ```
 sudo zypper install git cmake npm
 sudo zypper install -t pattern devel_basis
@@ -10,7 +14,7 @@ sudo n stable
 pip3 install psutil crcengine ujson pyserial numpy structlog
 ```
 
-# 2. Install hamlib python binding
+# 3. Install hamlib python binding
 ```
 sudo zypper install git python3-devel swig
 cd ~/Downloads
@@ -23,7 +27,7 @@ sudo make install
 sudo ldconfig
 ```
 
-# 3. Install FreeDATA
+# 4. Install FreeDATA
 ```
 git clone https://github.com/DJ2LS/FreeDATA.git
 cd FreeDATA/gui
