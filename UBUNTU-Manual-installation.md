@@ -39,7 +39,7 @@ make
 # Optional: Update Hamlib
 Older versions of Ubuntu, like Ubuntu 20.04 LTS or Suse have sometimes outdated versions of Hamlib in their repositories. If you need a newer version, because of your radio for example, you can install the latest version from source.
 ```
-sudo apt install libusb-1.0-0
+sudo apt install libusb-1.0-0 swig
 cd ~/Downloads
 wget https://github.com/Hamlib/Hamlib/releases/download/4.3.1/hamlib-4.3.1.tar.gz
 tar xvf hamlib-4.3.1.tar.gz
