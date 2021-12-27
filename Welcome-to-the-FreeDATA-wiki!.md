@@ -1,6 +1,4 @@
-# Welcome to the FreeDATA wiki!
-
-## Operating system matrix
+# Operating system matrix
 
 |  Operating System | AppBundle | TNC  | GUI  | Hamlib  | 
 |---|---|---|---|---|
