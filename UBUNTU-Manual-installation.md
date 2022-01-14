@@ -12,7 +12,7 @@ sudo apt install git build-essential cmake npm
 sudo npm install -g n
 sudo n stable
 sudo apt install python3-hamlib (if not found: python3-libhamlib2)
-sudo apt install python3 portaudio19-dev python3-pyaudio python3-pip
+sudo apt install python3 portaudio19-dev python3-pyaudio python3-pip python3-colorama
 pip3 install psutil crcengine ujson pyserial numpy structlog
 ```
 
